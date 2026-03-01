@@ -1,0 +1,6 @@
+services:
+  sammy-barmitzvah:
+    build: .
+    ports:
+      - "10002:80"
+    restart: always
